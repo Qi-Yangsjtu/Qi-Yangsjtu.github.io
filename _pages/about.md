@@ -71,7 +71,7 @@ I received my Ph.D. from [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/
 
 - *2026.10*: I was selected as **Outstanding Reviewer** by **CVPR 2026**!
 - *2026.09*: [SGR](https://dl.acm.org/doi/full/10.1145/3664199) received the **TOMM Best Paper Award 2025**!
-- *2026.09*: MAMG was accepted by **TMM**!
+- *2026.09*: [MAMG](https://xn--ieeexplore-05a.ieee.org/abstract/document/11783141) was accepted by **TMM**!
 - *2026.08*: [Rank2Score](https://arxiv.org/pdf/2509.23841) was accepted by **IJCV**!
 - *2026.05*: [ADC-GS++](https://ieeexplore.ieee.org/abstract/document/11526990) was accepted by **TVCG**!
 - *2026.05*: I was selected as **Silver Reviewer** by **ICML 2026**!
