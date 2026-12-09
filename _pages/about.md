@@ -69,6 +69,7 @@ I received my Ph.D. from [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/
 <p class="news-scroll-hint">Scroll down for older updates ↓</p>
 <div class="news-scroll" markdown="1" role="region" aria-label="News updates" tabindex="0">
 
+- *2026.12*: Radio-FF2 was accepted by **AAAI 2027**!
 - *2026.10*: I was selected as **Outstanding Reviewer** by **CVPR 2026**!
 - *2026.09*: [SGR](https://dl.acm.org/doi/full/10.1145/3664199) received the **TOMM Best Paper Award 2025**!
 - *2026.09*: [MAMG](https://xn--ieeexplore-05a.ieee.org/abstract/document/11783141) was accepted by **TMM**!
